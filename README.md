@@ -1,19 +1,19 @@
 # Mahbub Al Hasan — Personal Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS and vanilla JavaScript. No package installation or build step is required. All photographs are stored locally in `assets/`.
+A clean, responsive personal portfolio built with plain HTML, CSS and vanilla JavaScript. The visual system uses white, black, green and red, with subtle floating motion and reduced-motion accessibility support. No package installation or build step is required. Photographs are stored locally in `assets/`.
 
 ## Project files
 
 - `index.html` — page content and structure
-- `style.css` — responsive styling
+- `style.css` — responsive styling, colour system and animations
 - `script.js` — mobile navigation and current-year footer
 - `assets/` — portfolio photographs and the supplied nominee-profile screenshot
 - `favicon.svg` — browser tab icon
-- `vercel.json` — small Vercel URL configuration
+- `vercel.json` — Vercel configuration
 
-## Preview on your computer
+## Preview locally
 
-Open `index.html` in a browser. For a local server, open a terminal in this folder and run:
+Open `index.html` in a browser, or run this from the project folder:
 
 ```bash
 python -m http.server 8000
@@ -23,39 +23,31 @@ Then visit `http://localhost:8000`.
 
 ## Upload to GitHub
 
-1. Extract the ZIP file on your computer.
-2. Sign in to GitHub and create a new repository, for example `mahbub-al-hasan-portfolio`.
-3. Open the new repository and choose **Add file → Upload files**.
-4. Upload the *contents* of the extracted project folder. Make sure `index.html`, `style.css`, `script.js`, `vercel.json`, `favicon.svg`, `.gitignore`, `README.md` and the complete `assets` folder are at the repository's top level. Do not upload only the ZIP file.
+1. Extract the ZIP file.
+2. Create a new GitHub repository, for example `mahbub-al-hasan-portfolio`.
+3. Upload the contents of this folder to the repository root (not the ZIP itself).
+4. Make sure `index.html`, `style.css`, `script.js`, `vercel.json`, `favicon.svg`, `.gitignore`, this README and the complete `assets` folder are at the top level.
 5. Commit the files to the `main` branch.
 
-GitHub's upload guide: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
-
-## Deploy on Vercel from GitHub
+## Deploy with Vercel
 
 1. Sign in to Vercel and choose **Add New → Project**.
-2. Connect GitHub if prompted, then import `mahbub-al-hasan-portfolio`.
-3. Set **Root Directory** to `./` (the repository root).
+2. Import the GitHub repository.
+3. Set **Root Directory** to `./`.
 4. Choose **Other** as the Framework Preset.
-5. This is a static site, so there is no build command. In Build & Development Settings, enable the Build Command override and leave the command empty. With the `Other` preset and no `public` folder, Vercel serves the files from the repository root.
+5. Leave the Build Command empty; this is a static HTML website and does not need a build step.
 6. Deploy. Vercel will provide a public `*.vercel.app` address.
 
-Vercel's current guides:
-- Git deployment: https://vercel.com/docs/git
-- Build settings for static sites: https://vercel.com/docs/builds/configure-a-build
+## Update the website
 
-## Updating the site later
+Edit the HTML, CSS or JavaScript files, or replace photographs in `assets/` while keeping their filenames (or update the matching paths in `index.html`). Commit and push changes to GitHub; Vercel can automatically deploy updates from the connected production branch.
 
-Edit the relevant HTML/CSS/JS or replace photographs in `assets/`, keeping the file names or updating the matching `src` paths in `index.html`. Commit and push the changes to GitHub. Vercel will automatically create a new deployment when the connected production branch is updated.
+## Before publishing
 
-## Review before making the site public
-
-- Confirm the spelling and wording of all roles, awards, nomination details and dates.
-- Add the medical college/university name and current academic details when ready.
-- Confirm the nominee screenshot and all community photographs are appropriate to publish publicly, including permission from people shown where needed.
-- Consider whether you want your email address and age-at-nomination detail displayed publicly.
-- The image in the recognition section is the profile screenshot supplied for this portfolio; it is presented as a reference image, not a live external embed.
+- Verify the spelling and wording of all roles, awards, nominations and dates.
+- Confirm that photographs and the nominee-profile screenshot are appropriate to publish publicly, including permission from people shown where needed.
+- Review contact details and any personal information before making the repository public.
 
 ## Technical notes
 
-This project has no Node.js dependencies, backend, form processing, analytics or database. The contact section uses a `mailto:` link. Google Fonts are loaded from Google Fonts; the page otherwise uses local assets.
+This project has no Node.js dependencies, backend, analytics or database. The contact section uses a `mailto:` link. Google Fonts are loaded from Google Fonts; the site otherwise uses local assets.
