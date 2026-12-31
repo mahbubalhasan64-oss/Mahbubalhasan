@@ -1,0 +1,13 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Vercel local project metadata
+.vercel/
+
+# Logs
+*.log
